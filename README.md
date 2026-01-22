@@ -1,2 +1,2 @@
-# Software Engineering and Business Mode
-Meus projetos de Software Engineering and Business Mode
+# Software Engineering and Business Model
+Meus projetos de Software Engineering and Business Model
